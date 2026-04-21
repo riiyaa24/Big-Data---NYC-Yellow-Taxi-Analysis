@@ -61,6 +61,3 @@ This project covers the full data lifecycle — from raw ingestion to machine le
 - **Volume:** ~128 million trip records across 36 monthly `.parquet` files
 - **Schema:** 20 canonical columns including fare components, location IDs, timestamps, and surcharges
 
----
-
-## Project Structure
